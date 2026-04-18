@@ -1,9 +1,3 @@
 # HiddenMC
 
-## Setup
-
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
-
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+使 MC 窗口在屏幕捕获中隐藏，安全实现在希沃上玩 MC！
