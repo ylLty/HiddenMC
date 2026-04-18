@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "hiddenmc",
+	"version": "${version}",
+	"name": "HiddenMC",
+	"description": "使 MC 窗口在屏幕捕获中隐藏，安全实现在希沃上玩 MC !",
+	"authors": [
+		"yl_lty"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"icon": "assets/hiddenmc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.yllty.hiddenmc.HiddenMC"
+		],
+		"client": [
+			"dev.yllty.hiddenmc.client.HiddenMCClient"
+		]
+	},
+	"mixins": [
+		"hiddenmc.mixins.json",
+		{
+			"config": "hiddenmc.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.14.0",
+		"java": ">=8"
+	}
+}
